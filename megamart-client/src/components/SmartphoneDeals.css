@@ -1,0 +1,151 @@
+.deals-container {
+  padding: 20px;
+  background-color: transparent;
+
+}
+
+.section-title {
+  font-weight: bold;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  margin-top: 80px;
+  
+  color: #333;
+}
+
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.deal-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: border 0.3s ease;
+  border: 2px solid transparent;
+  
+}
+
+.deal-card:hover {
+  border: 2px solid #007bff; /* إطار أزرق عند الوقوف */
+}
+
+.phone-img {
+  max-width: 100%;
+  height: 140px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.phone-name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.price-info {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.discounted-price {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.discount-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 6px;
+}
+
+.discount-tag {
+  background-color: #ffc107;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.save-amount {
+  color: green;
+  font-weight: 500;
+}
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom:40px
+}
+
+.view-all-link {
+  color: #007bff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding-top: 58px;
+}
+
+.view-all-link:hover {
+  color: #0056b3;
+}
+
+.section-title {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #333;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: rgba(0, 123, 255, 0.2); /* خط أزرق خفيف */
+  border-radius: 2px;
+}
+
+.highlighted-word {
+  color: #007bff;
+  position: relative;
+ 
+}
+
+.section-title {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #333;
+  position: relative;
+  padding-bottom: 8px;
+  margin-bottom: 0;
+  
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #007bff;
+  border-radius: 2px;
+
+}

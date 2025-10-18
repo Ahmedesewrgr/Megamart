@@ -1,0 +1,95 @@
+.categories-container {
+  padding: 20px;
+  background-color: transparent;
+}
+
+.categories-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline; /* يخلي View All على نفس خط العنوان */
+  margin-bottom: 20px;
+}
+
+.categories-title {
+  font-weight: bold;
+  font-size: 1.6rem;
+  color: #333;
+}
+
+.view-all-link {
+  color: #007bff;
+  font-weight: 500;
+  text-decoration: none;
+  
+}
+
+.view-all-link:hover {
+  color: #0056b3;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 24px;
+  justify-content: center;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+   background-color: transparent;
+  border: none;
+
+}
+
+.category-icon {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #f2f2f2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  
+  box-shadow: none; 
+}
+
+.category-icon img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.category-label {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+}
+.categories-title {
+  font-weight: bold;
+  font-size: 1.6rem;
+  color: #333;
+  position: relative;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.categories-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #007bff; /* الخط الأزرق العريض */
+  border-radius: 2px;
+}
+
+.highlighted-word {
+  color: #007bff;
+  font-weight: 600;
+}
